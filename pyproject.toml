@@ -49,7 +49,7 @@ mestre-script = "app.scripts.mestre:main"
 
 [build-system]
 requires = [
-    "setuptools>=61.0",
+    "setuptools>=83.0.0",
     "setuptools-scm",
 ]
 
